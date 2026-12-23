@@ -1,6 +1,6 @@
 import os
 
-LINE = "The snacks filed a restraining order against your 2 AM visits."
+LINE = "I hid nothing; your midnight self ate tomorrow's snacks yesterday."
 
 
 def main() -> None:
